@@ -25,8 +25,14 @@ namespace ConsoleUI
 
         public static void GreetByName(string name)
         {
-
-            throw new NotImplementedException();
+            if (String.IsNullOrEmpty(name) == true)
+            {
+                throw new ArgumentException("Cannot pass empty name into Greeting.");
+            }
+            else
+            {
+                Console.WriteLine($"Welcome {name}!!!");
+            }
         }
     }
 }
